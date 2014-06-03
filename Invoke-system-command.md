@@ -25,7 +25,7 @@ Creating an executable jar file
 |Command string array|           Windows          |        Ubuntu        |
 | :----------------: | :------------------------: | :------------------: |
 |    ```cmd[0]```    | ```cmd``` or ```cmd.exe``` |    ```/bin/sh```     |
-|    ```cmd[1]```    |   ```/c``` or ```/k```†    | ```-c``` or ```-k``` |
+|    ```cmd[1]```    |   ```/c``` or ```/k```     | ```-c``` or ```-k``` |
 |    ```cmd[2]```    |     Commands such as ```ping 127.0.0.1```         |
 
 
