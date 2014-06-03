@@ -293,8 +293,8 @@ Appendix: File structure
 ```
 
 
-[1]: https://github.com/MarcoXZh/ProgrammingNotes/blob/master/Java/JUnitTestFramework/source/Addition.java
-[2]: https://github.com/MarcoXZh/ProgrammingNotes/blob/master/Java/JUnitTestFramework/testcase/StringTest.java
-[3]: https://github.com/MarcoXZh/ProgrammingNotes/blob/master/Java/JUnitTestFramework/testcase/AdditionTest.java
-[4]: https://github.com/MarcoXZh/ProgrammingNotes/blob/master/Java/JUnitTestFramework/testsuite/TestSuiteStyle1.java
-[5]: https://github.com/MarcoXZh/ProgrammingNotes/blob/master/Java/JUnitTestFramework/testsuite/TestSuiteStyle2.java
+[1]: https://github.com/MarcoXZh/ProgrammingNotes/blob/master/Java/JUnitTestFramework/src/source/Addition.java
+[2]: https://github.com/MarcoXZh/ProgrammingNotes/blob/master/Java/JUnitTestFramework/JUnitTest/testcase/StringTest.java
+[3]: https://github.com/MarcoXZh/ProgrammingNotes/blob/master/Java/JUnitTestFramework/JUnitTest/testcase/AdditionTest.java
+[4]: https://github.com/MarcoXZh/ProgrammingNotes/blob/master/Java/JUnitTestFramework/JUnitTest/testsuite/TestSuiteStyle1.java
+[5]: https://github.com/MarcoXZh/ProgrammingNotes/blob/master/Java/JUnitTestFramework/JUnitTest/testsuite/TestSuiteStyle2.java
