@@ -13,8 +13,9 @@ Step by step
 ============
 
 
+
   Getting ready
-  -------------------
+  -------------
 
   1. Create new Java project “JUnitTestSample” in Eclipse.
   
@@ -77,8 +78,9 @@ public class Addition {
 } // public class Addition
 ```
 
+
   Create test cases
-  ------------------
+  -----------------
 
   1. Create a new source folder “**JUnitTest**”.
      (You may want maintain test case files in separated source folder).
