@@ -2,13 +2,17 @@
 
   - **Java**
 
-    - [Executable jar] [1]
+    - [Executable jar] [java01]
 
-    - [Invoke system command] [2]
+    - [Invoke system command] [java02]
 
-    - [Testing with JUnit] [3]
+    - [Testing with JUnit] [java03]
 
   - **JavaScript**
+
+   - [Object oriented programming] [js01]
+
+   - [Filefox extension development] [js02]
 
   - **Python**
 
@@ -18,7 +22,11 @@
 
   - **Ruby on Rails**
 
+
+
 [0]: https://github.com/MarcoXZh/ProgrammingNotes/wiki
-[1]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Creating-an-executable-jar-file
-[2]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Invoke-system-command
-[3]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Testing-with-JUnit
+[java01]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Creating-an-executable-jar-file
+[java02]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Invoke-system-command
+[java03]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Testing-with-JUnit
+[js01]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Object-oriented-programming
+[js02]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Filefox-extension-development
