@@ -37,7 +37,7 @@ Creating an executable jar file
     ```
     You can find the source code [here] [1] and image file [here] [2].
 
- 2. Create a manifest list file ```mainfest.mf```, and set the class as main class.
+ 2. Create a manifest list file ```manifest.mf```, and set the class as main class.
 
     **Note**: The empty line after the ```Main-Class``` definition is necessary!
 
