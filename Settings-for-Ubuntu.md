@@ -68,26 +68,25 @@ Change Application Icons
 3. In the properties dialog, click the icon image and choose your favorite one.
 
 
-Setup Thunderbird email account (UAlberta)
-==========================================
+Setup Thunderbird (UAlberta)
+============================
 
 Incoming:
 
-   |                         |                  |
-   | :---------------------- | :--------------- |
-   |  Account Type           |  IMAP            |
-   |  Incoming Mail Server   |  imap.gmail.com  |
-   |  Port                   |  993             |
-   |  Connection security    |  SSL/TLS         |
-   |  Authentication method  |  Autodetect      |
-
+|                         |                  |
+| :---------------------- | :--------------- |
+|  Account Type           |  IMAP            |
+|  Incoming Mail Server   |  imap.gmail.com  |
+|  Port                   |  993             |
+|  Connection security    |  SSL/TLS         |
+|  Authentication method  |  Autodetect      |
 
 Outgoing:
 
-   |                         |                                         |
-   | :---------------------- | :-------------------------------------- |
-   |  Account Type           |  SMTP                                   |
-   |  Incoming Mail Server   |  smtp.gmail.com                         |
-   |  Port                   |  587                                    |
-   |  Connection security    |  Autodetect (Will finally be STARTTLS)  |
-   |  Authentication method  |  Autodetect                             |
+|                         |                                         |
+| :---------------------- | :-------------------------------------- |
+|  Account Type           |  SMTP                                   |
+|  Incoming Mail Server   |  smtp.gmail.com                         |
+|  Port                   |  587                                    |
+|  Connection security    |  Autodetect (Will finally be STARTTLS)  |
+|  Authentication method  |  Autodetect                             |
