@@ -73,7 +73,7 @@ Setup Thunderbird (UAlberta)
 
 Incoming:
 
-|                         |                  |
+|  Property               |  Value           |
 | :---------------------- | :--------------- |
 |  Account Type           |  IMAP            |
 |  Incoming Mail Server   |  imap.gmail.com  |
@@ -83,7 +83,7 @@ Incoming:
 
 Outgoing:
 
-|                         |                                         |
+|  Property               |  Value                                  |
 | :---------------------- | :-------------------------------------- |
 |  Account Type           |  SMTP                                   |
 |  Incoming Mail Server   |  smtp.gmail.com                         |
