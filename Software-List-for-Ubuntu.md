@@ -19,8 +19,7 @@ Ubuntu Software Center
 
 7. Dropbox
 
-   If update from source code, you can find current installation at ```$HOME/.dropbox-dist``` or
-   ``` /var/lib/dropbox/.dropbox-dist```
+   If update from source code, you can find current installation at ```$HOME/.dropbox-dist``` or    ```/var/lib/dropbox/.dropbox-dist```
 
 8. GIT
 
