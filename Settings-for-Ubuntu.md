@@ -41,11 +41,13 @@ Adjust Tooltip colors
 The default tooltip background color is black while default foreground color is white.
 
 1. Open the current theme's setting file with text editor:
+
    ```sh
    sudo gedit /usr/share/themes/Ambiance/gtk-2.0/gtkrc
    ```
 
 2. Locate the first line and change values as follows:
+
    ```
     tooltip_fg_color: #000000
     tooltip_bg_color: #f5f5b5
@@ -59,6 +61,7 @@ Change Application Icons
 
 
 1. Open applications folder in explorer with super user priviledge
+
    ```sh
    sudo nautilus /usr/share/applications
    ```
@@ -66,6 +69,16 @@ Change Application Icons
 2. Right click the target application, choose ```Properties```.
 
 3. In the properties dialog, click the icon image and choose your favorite one.
+
+
+Chrome Garbled Bookmarks
+========================
+
+Just install the "Wen Quan Yi" X-font:
+
+```sh
+sudo apt-get install ttf-wqy-microhei ttf-wqy-zenhei xfonts-wqy
+```
 
 
 Setup Thunderbird (UAlberta)
