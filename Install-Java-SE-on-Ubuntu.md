@@ -1,4 +1,4 @@
-1. Download the latest release of JDK (JDK 8 update 05) and extract it.
+1. Download the latest release of JDK (JDK 8 update 11) and extract it.
 
    ```sh
    tar -xvf jdk-8u5-linux-x64.tar.gz
@@ -8,15 +8,15 @@
 
    ```sh
    sudo mkdir /usr/lib/jvm
-   sudo mv jdk1.8.0_05 /usr/lib/jvm/jdk1.8.0_05
+   sudo mv jdk1.8.0_11 /usr/lib/jvm/jdk1.8.0_11
    ```
 
 3. Set up system varibles
 
    ```sh
-   sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk1.8.0_05/bin/java" 1
-   sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk1.8.0_05/bin/javac" 1
-   sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/lib/jvm/jdk1.8.0_05/bin/javaws" 1
+   sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk1.8.0_11/bin/java" 1
+   sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk1.8.0_11/bin/javac" 1
+   sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/lib/jvm/jdk1.8.0_11/bin/javaws" 1
    ```
 
 4. Configure java path priority
@@ -41,7 +41,7 @@
 
      ```
      # Java SE Environment Variables Setting for Linux
-     export JAVA_HOME=/usr/lib/jvm/jdk1.8.0_05
+     export JAVA_HOME=/usr/lib/jvm/jdk1.8.0_11
      export PATH=$PATH:$JAVA_HOME/bin
      ```
 
