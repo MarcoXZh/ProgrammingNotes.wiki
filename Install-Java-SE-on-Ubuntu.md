@@ -1,7 +1,7 @@
 1. Download the latest release of JDK (JDK 8 update 11) and extract it.
 
    ```sh
-   tar -xvf jdk-8u5-linux-x64.tar.gz
+   tar -xvf jdk-8u11-linux-x64.tar.gz
    ```
 
 2. Create ```JVM``` directory and move java source folder to it:
