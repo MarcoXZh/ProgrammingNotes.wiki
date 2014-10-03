@@ -17,19 +17,24 @@ Ubuntu Software Center
 
 6. Firefox Addons: ChmFox, DOM Inspector, Firebug*
 
-7. GIT
+7. Dropbox
 
-8. Python-pip
+   If update from source code, you can find current installation at
+   ```$HOME/.dropbox-dist``` or    ```/var/lib/dropbox/.dropbox-dist```
 
-9. R-base, R-base-dev*
+8. GIT
 
-10. GIMP
+9. Python-pip
 
-11. Banshee
+10. R-base, R-base-dev*
 
-12. GStreamer
+11. GIMP
 
-13. Eclipse
+12. Banshee
+
+13. GStreamer
+
+14. Eclipse
 
 
 Downloaded
