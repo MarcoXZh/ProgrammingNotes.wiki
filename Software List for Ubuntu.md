@@ -30,11 +30,13 @@ Ubuntu Software Center
 
 11. GIMP
 
-12. Banshee
+12. Inkscape
 
-13. GStreamer
+13. Banshee
 
-14. Eclipse
+14. GStreamer
+
+15. Eclipse
 
 
 Downloaded
