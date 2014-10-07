@@ -55,3 +55,10 @@
      ```sh
      latex small2e
      ```
+
+7. If you cannot import EPS files
+
+     ```sh
+     sudo apt-get install texlive-font-utils
+     ```
+
