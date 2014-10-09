@@ -75,8 +75,8 @@ GEdit Chinese Garbled
 =====================
 
 ```sh
-gsettings set org.gnome.gedit.preferences.encodings auto-detected \
-    "['GB18030', 'UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16']"
+dconf write /org/gnome/gedit/preferences/encodings/auto-detected \
+    "['CURRENT', 'GBK', 'GB18030', 'GB2312', 'UTF-8', 'UTF-16']"
 ```
 
 
