@@ -42,14 +42,10 @@ Ubuntu Software Center
 Downloaded
 ==========
 
-1. Chrome
+1. Texmaker
 
-   Download link: https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
-
-2. Texmaker
+2. RStudio*
 
 3. JAVA SDK
 
 4. TexLive
-
-5. RStudio*
