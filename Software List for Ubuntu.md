@@ -15,28 +15,30 @@ Ubuntu Software Center
 
 5. Chinese Calendar
 
-6. Firefox Addons: ChmFox, DOM Inspector, Firebug*
+6. Chromium
 
-7. Dropbox
+7. Firefox Addons: ChmFox, DOM Inspector, Firebug*
+
+8. Dropbox
 
    If update from source code, you can find current installation at
    ```$HOME/.dropbox-dist``` or    ```/var/lib/dropbox/.dropbox-dist```
 
-8. GIT
+9. GIT
 
-9. Python-pip
+10. Python-pip
 
-10. R-base, R-base-dev*
+11. R-base, R-base-dev*
 
-11. GIMP
+12. GIMP
 
-12. Inkscape
+13. Inkscape
 
-13. Banshee
+14. Banshee
 
-14. GStreamer
+15. GStreamer
 
-15. Eclipse
+16. Eclipse
 
 
 Downloaded
