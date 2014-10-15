@@ -1,22 +1,22 @@
-1. Download the latest release of JDK (JDK 8 update 20) and extract it.
+1. Download the latest release of JDK (JDK 8 update 25) and extract it.
 
    ```sh
-   tar -xvf jdk-8u20-linux-x64.tar.gz
+   tar -xvf jdk-8u25-linux-x64.tar.gz
    ```
 
 2. Create ```JVM``` directory and move java source folder to it:
 
    ```sh
    sudo mkdir /usr/lib/jvm
-   sudo mv jdk1.8.0_20 /usr/lib/jvm/jdk1.8.0_20
+   sudo mv jdk1.8.0_25 /usr/lib/jvm/jdk1.8.0_25
    ```
 
 3. Set up system varibles
 
    ```sh
-   sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk1.8.0_20/bin/java" 1
-   sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk1.8.0_20/bin/javac" 1
-   sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/lib/jvm/jdk1.8.0_20/bin/javaws" 1
+   sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk1.8.0_25/bin/java" 1
+   sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk1.8.0_25/bin/javac" 1
+   sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/lib/jvm/jdk1.8.0_25/bin/javaws" 1
    ```
 
 4. Configure java path priority
@@ -41,7 +41,7 @@
 
      ```
      # Java SE Environment Variables Setting for Linux
-     export JAVA_HOME=/usr/lib/jvm/jdk1.8.0_20
+     export JAVA_HOME=/usr/lib/jvm/jdk1.8.0_25
      export PATH=$PATH:$JAVA_HOME/bin
      ```
 
