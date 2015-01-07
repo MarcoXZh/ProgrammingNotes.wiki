@@ -17,37 +17,43 @@ Ubuntu Software Center
 
 6. Chromium
 
-7. Firefox Addons: ChmFox, DOM Inspector, Firebug*
+7. Firefox Addons: ChmFox, Firebug*
 
 8. Dropbox
 
    If update from source code, you can find current installation at
    ```$HOME/.dropbox-dist``` or    ```/var/lib/dropbox/.dropbox-dist```
 
-9. GIT
+9. GIMP
 
-10. Python-pip
+10. Inkscape
 
-11. R-base, R-base-dev*
+11. Banshee
 
-12. GIMP
+12. GStreamer
 
-13. Inkscape
+13. Java
+   ```sh
+   sudo add-apt-repository ppa:webupd8team/java
+   sudo apt-get update
+   sudo apt-get install oracle-java8-installer
+   ```
 
-14. Banshee
+13. GIT
 
-15. GStreamer
+14. Python-pip
 
-16. Eclipse
+15. Eclipse
 
+16. TexLive
 
-Downloaded
-==========
+17. Texmaker
+   ```sh
+   sudo add-apt-repository ppa:tsvetko.tsvetkov/trusty-backports
+   sudo apt-get update
+   sudo apt-get install texmaker
+   ```
 
-1. Texmaker
+18. R-base, R-base-dev*
 
-2. RStudio*
-
-3. JAVA SDK
-
-4. TexLive
+19. RStudio*
