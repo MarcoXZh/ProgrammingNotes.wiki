@@ -7,11 +7,7 @@
 
     - [Settings] [ubuntu02]
 
-    - [Install Java SE from source code] [ubuntu03]
-
-    - [Install TexLive] [ubuntu04]
-
-
+ 
   - **Java**
 
     - [Executable jar] [java01]
@@ -44,8 +40,6 @@
 [home]: https://github.com/MarcoXZh/ProgrammingNotes/wiki
 [ubuntu01]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Software-List-for-Ubuntu
 [ubuntu02]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Settings-for-Ubuntu
-[ubuntu03]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Install-Java-SE-on-Ubuntu
-[ubuntu04]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Install-TeXLive-on-Ubuntu
 [java01]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Creating-an-executable-jar-file
 [java02]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Invoke-system-command
 [java03]: https://github.com/MarcoXZh/ProgrammingNotes/wiki/Testing-with-JUnit
