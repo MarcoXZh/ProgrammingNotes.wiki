@@ -55,5 +55,11 @@ Ubuntu Software Center
    ```
 
 18. R-base, R-base-dev*
+   ```sh
+   sudo add-apt-repository "deb http://cran.rstudio.com/bin/linux/ubuntu $(lsb_release -cs)/"
+   sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9
+   sudo apt-get update
+   sudo apt-get install r-base r-base-dev
+   ```
 
 19. RStudio*
