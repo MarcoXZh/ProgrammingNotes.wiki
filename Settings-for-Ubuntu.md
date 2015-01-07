@@ -80,16 +80,6 @@ dconf write /org/gnome/gedit/preferences/encodings/auto-detected \
 ```
 
 
-Chrome Garbled Bookmarks
-========================
-
-Just install the "Wen Quan Yi" X-font:
-
-```sh
-sudo apt-get install ttf-wqy-microhei ttf-wqy-zenhei xfonts-wqy
-```
-
-
 Setup Thunderbird (UAlberta)
 ============================
 
