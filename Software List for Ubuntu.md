@@ -9,52 +9,34 @@ Ubuntu Software Center
 
 2. 7zip
 
-3. Adobe Flash Player
+3. Adobe Flash Player && Pepper Flash Plugin
 
-4. Pepper Flash Plugin
+4. Chinese Calendar
 
-5. Chinese Calendar
+5. Chromium
 
-6. Chromium
+6. Firefox Addons: ChmFox, Firebug*
 
-7. Firefox Addons: ChmFox, Firebug*
-
-8. Dropbox
+7. Dropbox
 
    If update from source code, you can find current installation at
    ```$HOME/.dropbox-dist``` or    ```/var/lib/dropbox/.dropbox-dist```
 
-9. GIMP
-
-10. Inkscape
-
-11. Banshee
-
-12. GStreamer
-
-13. Java
+8. Java
    ```sh
    sudo add-apt-repository ppa:webupd8team/java
    sudo apt-get update
    sudo apt-get install oracle-java8-installer
    ```
 
-13. GIT
-
-14. Python-pip
-
-15. Eclipse
-
-16. TexLive
-
-17. Texmaker
+9. Texmaker
    ```sh
    sudo add-apt-repository ppa:tsvetko.tsvetkov/trusty-backports
    sudo apt-get update
    sudo apt-get install texmaker
    ```
 
-18. R-base, R-base-dev*
+10. R-base, R-base-dev*
    ```sh
    sudo add-apt-repository "deb http://cran.rstudio.com/bin/linux/ubuntu $(lsb_release -cs)/"
    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9
@@ -62,4 +44,46 @@ Ubuntu Software Center
    sudo apt-get install r-base r-base-dev
    ```
 
-19. RStudio*
+11. GIT
+
+12. Eclipse
+
+    + Download Eclipse IDE package
+
+    + Extract it and get the ```eclipse``` folder, move it to ```/usr/lib/```:
+      ```sh
+      sudo mv eclipse/ /usr/lib/eclipse/
+      ```
+
+    + Create a launcher shortcut:
+      ```sh
+      sudo gedit /usr/share/applications/eclipse.desktop
+      ```
+
+    + Paste the following content into the ```eclipse.desktop``` file and save:
+      ```sh
+      [Desktop Entry]
+      Name=Eclipse
+      Type=Application
+      Exec=/usr/lib/eclipse/eclipse
+      Terminal=false
+      Icon=/usr/lib/eclipse/icon.xpm
+      Comment=Integrated Development Environment
+      NoDisplay=false
+      Categories=Development;IDE;
+      Name[en]=Eclipse
+      ```
+
+    + Now the Eclipse IDE can be found from the Unity Dash
+
+13. TexLive
+
+14. RStudio*
+
+15. GIMP
+
+16. Inkscape
+
+17. Banshee
+
+18. GStreamer
