@@ -76,14 +76,19 @@ Ubuntu Software Center
 
     + Now the Eclipse IDE can be found from the Unity Dash
 
-13. TexLive
+13. Python-PIP
 
-14. RStudio*
+14. TexLive
 
-15. GIMP
+15. RStudio*
 
-16. Inkscape
+16. GIMP
 
-17. Banshee
+17. Inkscape
 
-18. GStreamer
+18. Banshee
+
+19. VLC
+
+20. GStreamer
+
