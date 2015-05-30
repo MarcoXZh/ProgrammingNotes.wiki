@@ -80,6 +80,20 @@ dconf write /org/gnome/gedit/preferences/encodings/auto-detected \
 ```
 
 
+Add SSH key to System
+=====================
+
+https://confluence.atlassian.com/pages/viewpage.action?pageId=270827678
+
+https://confluence.atlassian.com/display/BITBUCKET/Set+up+SSH+for+Git
+
+
+MHTML Support of Google Chrome/Chromium
+=======================================
+
+Open the ```chrome://flags``` page, and enable the ```Save Page as MHTML``` option.
+
+
 Setup Thunderbird (UAlberta)
 ============================
 
